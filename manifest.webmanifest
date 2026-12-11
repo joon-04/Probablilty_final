@@ -1,0 +1,16 @@
+{
+  "name": "존버 계산기",
+  "short_name": "존버 계산기",
+  "description": "S&P 500을 산 679명의 실제 기록으로 보는 보유 기간별 손실 확률",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f5",
+  "theme_color": "#1f4e79",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
